@@ -1,14 +1,24 @@
 # Free Resume Website Templates
 
-Eight free resume website designs you can put online in about 15 minutes. No coding, no sign-up fees, no paywall when you want your PDF.
+Eight free resume designs you can use two ways: make a one-page PDF resume online in your browser, or put your resume online as your own website on GitHub Pages. No coding, no sign-up fees, no paywall when you want your PDF.
 
-**Live demo:** https://craftedbysaad.github.io/resume-website-templates/
+<p align="center">
+  <a href="https://webbysaad.com/free-resume-builder/"><b>Make your resume online (free)</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://craftedbysaad.github.io/resume-website-templates/">See the live demo</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://webbysaad.com/how-to-build-a-resume-website-free-ai/">Read the step-by-step guide</a>
+</p>
 
-**Step-by-step guide:** https://webbysaad.com/how-to-build-a-resume-website-free-ai/
+### Quickest way: the free online resume builder
 
-**No GitHub account? Make your resume online:** https://webbysaad.com/free-resume-builder/ (same 8 designs, live preview, free one-page PDF)
+Pick a design, fill in a form, see a live preview and download your PDF. No GitHub account and no sign-up needed. Click a screenshot to open it.
 
-![Studio design](previews/studio.webp)
+<a href="https://webbysaad.com/free-resume-builder/"><img src="screenshots/free-resume-builder-designs.webp" alt="The 8 resume designs in the free online resume builder on Web by Saad" width="100%"></a>
+
+<a href="https://webbysaad.com/free-resume-builder/"><img src="screenshots/free-resume-builder-editor.webp" alt="Resume builder form with a live preview and a Download PDF button" width="100%"></a>
+
+Want your resume as a website with its own link instead? Follow the steps below.
 
 ## What you get
 
@@ -38,10 +48,10 @@ Preview any design on the demo by adding `?template=name` to the link, for examp
 
 | | |
 | --- | --- |
-| ![Classic](previews/classic.webp) | ![Minimal](previews/minimal.webp) |
-| ![Code](previews/code.webp) | ![Bold](previews/bold.webp) |
-| ![Timeline](previews/timeline.webp) | ![Elegant](previews/elegant.webp) |
-| ![Sidebar](previews/sidebar.webp) | |
+| ![Studio](previews/studio.webp) | ![Classic](previews/classic.webp) |
+| ![Minimal](previews/minimal.webp) | ![Code](previews/code.webp) |
+| ![Bold](previews/bold.webp) | ![Timeline](previews/timeline.webp) |
+| ![Elegant](previews/elegant.webp) | ![Sidebar](previews/sidebar.webp) |
 
 ## Make it yours (no coding)
 
