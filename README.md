@@ -3,7 +3,10 @@
 Eight free resume website designs you can put online in about 15 minutes. No coding, no sign-up fees, no paywall when you want your PDF.
 
 **Live demo:** https://craftedbysaad.github.io/resume-website-templates/
+
 **Step-by-step guide:** https://webbysaad.com/how-to-build-a-resume-website-free-ai/
+
+**No GitHub account? Make your resume online:** https://webbysaad.com/free-resume-builder/ (same 8 designs, live preview, free one-page PDF)
 
 ![Studio design](previews/studio.webp)
 

@@ -75,7 +75,7 @@
         : '<a href="?template=' + x + '">' + NAMES[x] + "</a>";
     }).join("");
     return '<footer class="foot"><p class="foot-switch">Design: ' + links + '<em class="foot-soon">More designs coming soon</em></p>' +
-      '<p class="foot-credit">Built with the free <a href="https://github.com/craftedbysaad/resume-website-templates">resume website templates</a> by <a href="https://webbysaad.com">Web by Saad</a></p></footer>';
+      '<p class="foot-credit">Built with the free <a href="https://github.com/craftedbysaad/resume-website-templates">resume website templates</a> by <a href="https://webbysaad.com">Web by Saad</a>. No GitHub account? Make yours with the <a href="https://webbysaad.com/free-resume-builder/">free online resume builder</a>.</p></footer>';
   }
 
   var about = R.summary ? "<p>" + esc(R.summary) + "</p>" : "";
